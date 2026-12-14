@@ -1,6 +1,6 @@
 <a href="https://ingotadp.io">
     <img
-        src="https://raw.githubusercontent.com/ingotadp/.github/main/assets/banners/main-banner.png"
+        src="/assets/banners/main-banner.png"
         alt="A Modern, Highly Modular Hub-and-Spoke Application Delivery Platform (ADP)"
         width="1100"
         height="250"
@@ -32,10 +32,13 @@
 
 ```text
 ingotadp.github.io/
-├── CNAME           # Custom domain binding for ingotadp.io
-├── favicon.png     # Official IngotADP browser icon
-├── index.html      # Static landing page and architecture showcase
-└── README.md       # Repository documentation
+├── assets/
+│   └── banners/
+│       └── main-banner.png     # Repository header banner
+├── CNAME                       # Custom domain binding for ingotadp.io
+├── favicon.png                 # Official IngotADP browser icon
+├── index.html                  # Static landing page and architecture showcase
+└── README.md                   # Repository documentation
 ```
 
 ## Licence
